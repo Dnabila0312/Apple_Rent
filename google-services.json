@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394511172445",
+    "project_id": "applerent",
+    "storage_bucket": "applerent.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394511172445:android:8822391392b8022ddb9eb4",
+        "android_client_info": {
+          "package_name": "com.applerent.apple_rent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJeTfhikF_sb2BJd97O_V7pR5seUbi33A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
